@@ -2,7 +2,7 @@
 
 We hear a lot from experts about what generative AI is doing to research — much less from the people who actually use it day to day, or who deliberately choose not to. This repository holds a short **anonymous survey** put together at the [Institut de Neurosciences de la Timone](https://www.int.univ-amu.fr/) (Marseille, France) for researchers, students and engineers: which steps of your work you use AI for, which ones you keep it away from, how much you trust its answers, and whether you consider that use justifiable given its ecological and social costs.
 
-The poll ran from **30 November to 7 December 2026** and collected **383 responses**. Every answer was useful, "never" included; roles and fields were grouped broadly to further protect anonymity. It should take less than three minutes to fill in, and it is still open to ideas for the next iteration.
+The poll ran from **30 November to 7 December 2026** and collected **402 responses**. Every answer was useful, "never" included; roles and fields were grouped broadly to further protect anonymity. It should take less than three minutes to fill in, and it is still open to ideas for the next iteration.
 
 - **Take the survey**: <https://framaforms.org/whats-your-usage-of-generative-ai-1795446216>
 
@@ -12,12 +12,12 @@ The results page — charts of models used, usage frequency by role, task-level 
 
 - **Results**: <https://conect-int.github.io/2026-12_Usage_of_Generative_AI/>
 
-Headline numbers: 383 responses · 74% use AI frequently or every day · 64% pay for a subscription · 1 model used per person (median).
+Headline numbers: 402 responses · 74% use AI frequently or every day · 63% pay for a subscription · 1 model used per person (median).
 
 ## Where the survey was announced
 
 - Mastodon : https://neuromatch.social/@laurentperrinet/117706702668979241
-- [comp-neuro mailing list — announcement](https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/message/5U5YPRU6NSDSUXM5VHBGNRWLHO2JNHXW/)
+- [comp-neuro mailing list — announcement](https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cns.org/message/5U5YPRU6NSDSUXM5VHBGNRWLHO2JNHXW/)
 - [RISC échos — announcement](https://risc.cnrs.fr/echos/9681264)
 - [Bluesky](https://bsky.app/profile/laurentperrinet.bsky.social/post/3n3kcwdd25s2h)
 
@@ -26,9 +26,24 @@ Headline numbers: 383 responses · 74% use AI frequently or every day · 64% pay
 | File | Description |
 |---|---|
 | `whats_your_usage_of_generative_ai_.tsv` | Raw survey export (as received from Framaforms) |
-| `whats_your_usage_of_generative_ai__clean.csv` | Cleaned dataset used for the analysis |
-| `survey.py` | Script that reads the TSV and regenerates the results page |
+| `survey.ipynb` | Analysis notebook — reads the TSV, draws the charts, regenerates `index.html` |
 | `index.html` | The published results page (all charts embedded) |
+| `requirements.txt` | Python dependencies of the notebook |
+
+## Environment
+
+The analysis is a Jupyter notebook; its dependencies are listed in `requirements.txt`.
+To (re)create the environment and regenerate the results page:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab survey.ipynb
+```
+
+Then run all cells (*Kernel → Restart & Run All*): the notebook rewrites `index.html`
+next to the `.tsv`. The `.venv/` folder is local and git-ignored.
 
 ## Caveats
 
