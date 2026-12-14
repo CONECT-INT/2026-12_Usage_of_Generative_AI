@@ -2,7 +2,7 @@
 
 We hear a lot from experts about what generative AI is doing to research — much less from the people who actually use it day to day, or who deliberately choose not to. This repository holds a short **anonymous survey** put together at the [Institut de Neurosciences de la Timone](https://www.int.univ-amu.fr/) (Marseille, France) for researchers, students and engineers: which steps of your work you use AI for, which ones you keep it away from, how much you trust its answers, and whether you consider that use justifiable given its ecological and social costs.
 
-The poll ran from **30 November to 7 December 2026** and collected **402 responses**. Every answer was useful, "never" included; roles and fields were grouped broadly to further protect anonymity. It should take less than three minutes to fill in, and it is still open to ideas for the next iteration.
+The poll ran from **30 November to 7 December 2026** and collected **402 responses**. Every answer was useful, "never" included; fields were grouped broadly to further protect anonymity. It should take less than three minutes to fill in, and it is still open to ideas for the next iteration.
 
 - **Take the survey**: <https://framaforms.org/whats-your-usage-of-generative-ai-1795446216>
 
@@ -49,7 +49,7 @@ next to the `.tsv`. The `.venv/` folder is local and git-ignored.
 
 - **Self-selected sample.** Responses came through mailing lists and social media; this is a convenience sample, not a representative survey of any population.
 - **Anonymous and unverified.** Nobody can be checked for duplicates, or even for being a researcher — the anonymity that protects respondents also limits what we can verify.
-- **Self-reported.** Usage is what people say they do, not measured behaviour; roles and fields were grouped broadly.
+- **Self-reported.** Usage is what people say they do, not measured behaviour; fields were grouped broadly.
 - **A snapshot in a fast-moving ecosystem.** The poll closed on 7 December 2026; the picture will already be partly outdated by the time you read this.
 - **Exclusions.** Respondents who chose "I prefer not to answer" for field are left out of the by-field charts.
 
