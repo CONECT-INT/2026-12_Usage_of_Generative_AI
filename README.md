@@ -16,10 +16,10 @@ Headline numbers: 383 responses · 74% use AI frequently or every day · 64% pay
 
 ## Where the survey was announced
 
+- Mastodon : https://neuromatch.social/@laurentperrinet/117706702668979241
 - [comp-neuro mailing list — announcement](https://lists.cnsorg.org/hyperkitty/list/comp-neuro@lists.cnsorg.org/message/5U5YPRU6NSDSUXM5VHBGNRWLHO2JNHXW/)
 - [RISC échos — announcement](https://risc.cnrs.fr/echos/9681264)
-- [Mastodon — progress update ("already over 200 answers")](https://neuromatch.social/@laurentperrinet/117712377534041407)
-- [Bluesky — progress update ("over 216 answers")](https://bsky.app/profile/laurentperrinet.bsky.social/post/3n3mth2wyqs2g)
+- [Bluesky](https://bsky.app/profile/laurentperrinet.bsky.social/post/3n3kcwdd25s2h)
 
 ## Files in this repository
 
