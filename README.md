@@ -45,6 +45,12 @@ jupyter lab survey.ipynb
 Then run all cells (*Kernel → Restart & Run All*): the notebook rewrites `index.html`
 next to the `.tsv`. The `.venv/` folder is local and git-ignored.
 
+Or regenerate the page headlessly, without opening Jupyter Lab:
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace survey.ipynb
+```
+
 ## Caveats
 
 - **Self-selected sample.** Responses came through mailing lists and social media; this is a convenience sample, not a representative survey of any population.
