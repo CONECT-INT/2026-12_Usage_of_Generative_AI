@@ -8,7 +8,7 @@ The poll ran from **30 November to 7 December 2026** and collected **402 respons
 
 ## Results
 
-The results page — charts of models used, usage frequency by field of study, task-level use by field (tasks ranked by the grand-average use rate), confidence vs. self-rated expertise, ethical justifiability, monthly spending and correlations — is published on the main results page:
+The results page — charts of models used, usage frequency by field of study, task-level use by field (tasks ranked by the grand-average use rate), confidence vs. self-rated expertise, ethical justifiability, monthly spending and correlations, plus a curated sample of verbatim answers to the open-ended questions — is published on the main results page:
 
 - **Results**: <https://conect-int.github.io/2026-12_Usage_of_Generative_AI/>
 
