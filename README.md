@@ -63,4 +63,4 @@ Found an error, a misleading chart, or want to discuss the results? Please [open
 
 ---
 
-Laurent Perrinet — [INT (UMR 7289)](https://www.int.univ-amu.fr/) AMU/CNRS · <https://laurentperrinet.github.io/>
+In behalf of [CONECT](https://conect-int.github.io), Laurent Perrinet — [INT (UMR 7289)](https://www.int.univ-amu.fr/) AMU/CNRS · <https://laurentperrinet.github.io/>
