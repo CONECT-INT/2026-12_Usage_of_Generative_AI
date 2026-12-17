@@ -4,6 +4,8 @@ We hear a lot from experts about what generative AI is doing to research — muc
 
 The poll ran from **30 November to 7 December 2026** and collected **402 responses**. Every answer was useful, "never" included; fields were grouped broadly to further protect anonymity. It should take less than three minutes to fill in, and it is still open to ideas for the next iteration.
 
+[![DOI](https://zenodo.org/badge/github/1488361691.svg)](https://doi.org/10.5281/zenodo.25321845)
+
 - **Take the survey**: <https://framaforms.org/whats-your-usage-of-generative-ai-1795446216>
 
 ## Results
